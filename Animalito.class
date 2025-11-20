@@ -1,0 +1,67 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+abstract class Animalito {
+   protected String especie;
+   protected int edad;
+   protected String nombre;
+   protected double peso;
+
+   public Animalito(String var1, int var2, String var3, double var4) {
+      this.especie = var1.toUpperCase();
+      this.edad = var2;
+      this.nombre = var3.toUpperCase();
+      this.peso = var4;
+   }
+
+   public String getEspecie() {
+      return this.especie;
+   }
+
+   public int getEdad() {
+      return this.edad;
+   }
+
+   public String getNombre() {
+      return this.nombre;
+   }
+
+   public double getPeso() {
+      return this.peso;
+   }
+
+   public void setEspecie(String var1) {
+      this.especie = var1;
+   }
+
+   public void setEdad(int var1) {
+      this.edad = var1;
+   }
+
+   public void setNombre(String var1) {
+      this.nombre = var1;
+   }
+
+   public void setPeso(double var1) {
+      this.peso = var1;
+   }
+
+   public abstract String verTipoDeAnimal();
+
+   public String toString() {
+      return this.especie + "\t" + this.edad + " años\t" + this.nombre + "\t" + this.peso + "Kg";
+   }
+
+   public boolean equals(Object var1) {
+      if (this == var1) {
+         return true;
+      } else if (var1 != null && this.getClass() == var1.getClass()) {
+         Animalito var2 = (Animalito)var1;
+         return this.nombre.equals(var2.nombre);
+      } else {
+         return false;
+      }
+   }
+
+   public int hashCode() {
+      return this.nombre.hashCode();
+   }
+}
